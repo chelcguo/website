@@ -1,0 +1,189 @@
+# ============================================================
+#  ALL THE WORDS ON YOUR WEBSITE LIVE IN THIS FILE.
+#
+#  How to edit: change the text after a colon, keep the quotes.
+#  If your text has a double quote " in it, use a single
+#  quote ' instead, or ask Claude to make the change for you.
+#  Blog posts are separate: one file each in the "posts" folder.
+# ============================================================
+
+
+# ---------- Basics ----------
+
+name: "Chelsea Guo"
+
+# What shows in the top-left corner. When you pick a business
+# name, put it here (for example "Red Pen Admissions").
+brand_name: "Chelsea Guo"
+brand_tagline: "College essay & admissions consulting"
+
+# Shown in Google results and when someone shares your link.
+page_title: "Chelsea Guo | College Essay & Admissions Consulting"
+page_description: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford freshman admitted to four Ivy League colleges. Every edit returned within 24 hours."
+
+# The thin red strip at the very top. Leave "" to hide it.
+announcement: "Now booking for Regular Decision deadlines · Every edit returned within 24 hours"
+
+
+# ---------- Links you still need to add ----------
+
+# Your Calendly link for the free 20-minute call, e.g.
+# "https://calendly.com/your-name/free-consult"
+# While it's empty, every "Book" button scrolls to the inquiry form.
+booking_link: ""
+
+# Your Formspree form address, e.g. "https://formspree.io/f/abcd1234"
+# (see EDITING.md). While it's empty, the form shows a
+# "not connected yet" message instead of sending.
+form_endpoint: ""
+
+# Your business email. Leave "" to hide it.
+email: ""
+
+# Your photo: put the file in the "images" folder and write its
+# name here, e.g. "images/chelsea.jpg". Leave "" for the placeholder.
+photo: ""
+photo_alt: "Chelsea Guo"
+
+
+# ---------- Top of the page ----------
+
+hero:
+  headline: "The story is already in your draft. I help you find it."
+  intro: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford freshman admitted to four Ivy League colleges."
+  button: "Book a free 20-minute call"
+  link: "See services and prices"
+
+# The grey strip of four highlights under the top section.
+highlights:
+  - title: "Stanford"
+    detail: "Class of 2030"
+  - title: "4 Ivy League admits"
+    detail: "Columbia, Penn, Brown, Cornell"
+  - title: "Full ride to UNC"
+    detail: "Thomas Wolfe Scholarship"
+  - title: "24-hour edits"
+    detail: "Over Zoom, any time zone"
+
+
+# ---------- About ----------
+
+about:
+  heading: "About Chelsea"
+  paragraphs:
+    - "I was admitted to Stanford and four Ivy League colleges: Columbia (with a likely letter), Penn, Brown and Cornell. I also received the Thomas Wolfe Scholarship, UNC Chapel Hill's full-ride scholarship for writers; the Hodson Scholarship at Johns Hopkins; the Trustee Scholarship at Rice; and a half-tuition award at Emory as a finalist for the Woodruff Scholarship."
+    - "I'm now a freshman at Stanford, and I applied Regular Decision myself, so I know what these last few weeks are like. Early results are back, deadlines are close, and every essay suddenly feels like it isn't good enough. I really feel for students and parents in that spot, and I want to help."
+    - "I went to a competitive Bay Area public high school with no hooks. I wasn't a recruited athlete, a legacy, or first-generation. My application worked because the story held together."
+
+results_heading: "Admissions results"
+results:
+  - school: "Stanford University"
+    outcome: "Admitted"
+  - school: "Columbia University"
+    outcome: "Likely letter"
+  - school: "University of Pennsylvania"
+    outcome: "Admitted"
+  - school: "Brown University"
+    outcome: "Admitted"
+  - school: "Cornell University"
+    outcome: "Admitted"
+  - school: "UNC Chapel Hill"
+    outcome: "Thomas Wolfe Scholarship"
+  - school: "Johns Hopkins University"
+    outcome: "Hodson Scholarship"
+  - school: "Rice University"
+    outcome: "Trustee Scholarship"
+  - school: "Emory University"
+    outcome: "Woodruff finalist, half tuition"
+
+
+# ---------- A good eye for stories ----------
+
+approach:
+  heading: "A good eye for stories"
+  lead: "Most drafts I read already have something worth saying. It's usually buried in the third paragraph, or in a detail the student almost cut."
+  body: "I co-founded and edited a literary magazine that has received 1,500+ submissions from 45 countries, and I've tutored SAT, APUSH, AP Lang and creative writing for about three years. I'll tell you plainly what's working, what isn't, and how to build the whole application around the strongest part."
+  # The red-pen example. This is a made-up sample, not a real student's essay.
+  sample_label: "Illustrative sample edit, not a client essay"
+  sample_cut: "I have always been passionate about helping others and making a difference in my community."
+  sample_margin: "start here →"
+  sample_before: "Every Saturday I"
+  sample_underlined: "translated the pharmacy forms for my grandmother"
+  sample_after: ", and somewhere around the fourth visit I started translating for the woman in line behind us too."
+  sample_note: "This is your essay. Cut the opener, lead with the pharmacy, and let the reader see the change happen."
+
+
+# ---------- Services and prices ----------
+
+services_heading: "Services and prices"
+services:
+  - name: "Free intro call"
+    price: "Free"
+    unit: "20 minutes"
+    description: "We look at where your application stands and what to prioritize with the time left."
+  - name: "Personal statement edit"
+    price: "$200"
+    unit: "per essay"
+    description: "Big-picture story feedback plus line edits, returned within 24 hours."
+  - name: "Supplemental essays"
+    price: "$85"
+    unit: "each, or 5 for $400"
+    description: "'Why us,' community, short answers and everything in between."
+  - name: "Activities list rewrite"
+    price: "$125"
+    unit: "full list"
+    description: "Tighter descriptions that show impact within the character limits."
+  - name: "Interview prep"
+    price: "$85"
+    unit: "per session"
+    description: "Mock interview over Zoom with direct feedback on your answers."
+  - name: "Full consult"
+    price: "$125"
+    unit: "per hour"
+    description: "Strategy, essays and lists together, for students who want help across the whole application."
+services_note: "Pay by Zelle or PayPal."
+
+
+# ---------- Testimonials ----------
+# The section stays hidden until you add at least one.
+# Only use real quotes, with the person's permission. Example:
+#
+#   - quote: "Chelsea helped me find what my essay was really about."
+#     name: "Maya R., AP Lang student"
+#
+testimonials_heading: "What my tutoring students and families say"
+testimonials: []
+
+
+# ---------- Red booking section ----------
+
+booking:
+  heading: "Regular Decision is close. Let's use the time well."
+  text: "Because every edit comes back within 24 hours, I take on a limited number of students at a time."
+  button: "Book a free 20-minute call"
+  details:
+    - "Sessions over Zoom"
+    - "Based in Pacific time, working across time zones"
+    - "Domestic and international students"
+    - "Pay by Zelle or PayPal"
+
+
+# ---------- Inquiry form ----------
+
+contact:
+  heading: "Prefer to ask a question first?"
+  text: "Tell me where you're applying and what you need help with, and I'll get back to you."
+  button: "Send"
+  success: "Thanks, your message was sent. I'll be in touch soon."
+
+
+# ---------- Blog page ----------
+
+blog:
+  heading: "Blog"
+  intro: "Notes on essays, activities lists and interviews for the final stretch of college applications."
+
+
+# ---------- Bottom of the page ----------
+
+disclaimer: "Not affiliated with Stanford University or any college."

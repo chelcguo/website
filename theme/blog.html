@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ site.blog.heading }} | {{ site.brand_name }}{% endblock %}
+{% block description %}{{ site.blog.intro }}{% endblock %}
+{% block main %}
+<section class="band">
+  <div class="wrap reading">
+    <h1>{{ site.blog.heading }}</h1>
+    <p class="lede">{{ site.blog.intro }}</p>
+    {% if posts %}
+    <ul class="post-list">
+      {% for p in posts %}
+      <li>
+        <a href="{{ p.slug }}/"><h2>{{ p.title }}</h2></a>
+        <p class="post-date">{{ p.date_label }}</p>
+        {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="empty">First posts are on the way.</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} | {{ site.brand_name }}{% endblock %}
+{% block description %}{{ post.summary or site.page_description }}{% endblock %}
+{% block main %}
+<article class="band">
+  <div class="wrap reading">
+    <p class="back"><a href="../">All posts</a></p>
+    <h1>{{ post.title }}</h1>
+    <p class="post-date">{{ post.date_label }}</p>
+    <div class="prose">{{ post.html | safe }}</div>
+    <div class="post-cta">
+      <p>{{ site.booking.text }}</p>
+      <a class="btn" href="{{ book }}"{% if book_external %} target="_blank" rel="noopener"{% endif %}>{{ site.booking.button }}</a>
+    </div>
+  </div>
+</article>
+{% endblock %}
