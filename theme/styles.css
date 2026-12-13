@@ -119,9 +119,18 @@ nav a:not(.btn):hover { color: var(--cardinal); }
 .booking li { padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.22); }
 .booking li:first-child { border-top: 1px solid rgba(255, 255, 255, 0.22); }
 
+/* Booking calendar (Calendly) */
+.schedule { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 32px clamp(32px, 6vw, 88px); align-items: start; }
+.schedule h2 { margin-bottom: 18px; }
+.schedule-text p { font-size: 17px; max-width: 24em; margin-bottom: 22px; }
+.schedule-text .text-link { font-size: 15px; }
+.scheduler { background: #fff; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.calendly-inline-widget { min-width: 280px; height: 700px; }
+
 /* Inquiry form */
 .contact { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(32px, 6vw, 88px); align-items: start; }
-.contact h2 { margin-bottom: 16px; }
+.band-compact { padding-block: clamp(44px, 5vw, 72px); }
+.contact h2 { margin-bottom: 14px; font-size: clamp(24px, 2.4vw, 28px); }
 .contact > div p { color: var(--muted); font-size: 17px; max-width: 26em; }
 form { display: grid; gap: 20px; }
 .field-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
@@ -168,7 +177,7 @@ legend { float: left; margin-right: 8px; font-size: 15px; font-weight: 500; }
 
 /* Tablet */
 @media (max-width: 900px) {
-  .hero, .about, .approach, .booking-inner, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .about, .approach, .booking-inner, .schedule, .contact { grid-template-columns: minmax(0, 1fr); }
   .portrait { max-width: 440px; aspect-ratio: 5 / 4; }
   .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-text { order: -1; }
@@ -184,5 +193,7 @@ legend { float: left; margin-right: 8px; font-size: 15px; font-weight: 500; }
   .highlights b { font-size: 19px; }
   .manuscript { font-size: 17px; }
   .field-row { grid-template-columns: minmax(0, 1fr); }
+  .scheduler { margin-left: calc(-1 * var(--gutter) + 8px); margin-right: calc(-1 * var(--gutter) + 8px); }
+  .calendly-inline-widget { height: 1000px; }
   .price { font-size: 20px; }
 }

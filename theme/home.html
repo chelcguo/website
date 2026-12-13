@@ -98,7 +98,7 @@
     <div>
       <h2>{{ site.booking.heading }}</h2>
       <p>{{ site.booking.text }}</p>
-      <a class="btn btn-light" href="{{ book }}"{% if book_external %} target="_blank" rel="noopener"{% endif %}>{{ site.booking.button }}</a>
+      <a class="btn btn-light" href="{% if book_external %}#schedule{% else %}{{ book }}{% endif %}">{{ site.booking.button }}</a>
     </div>
     <ul>
       {% for d in site.booking.details %}
@@ -108,7 +108,22 @@
   </div>
 </section>
 
-<section class="band" id="contact">
+{% if site.booking_link %}
+<section class="band tinted" id="schedule">
+  <div class="wrap schedule">
+    <div class="schedule-text">
+      <h2>{{ site.schedule.heading }}</h2>
+      <p>{{ site.schedule.text }}</p>
+      <a class="text-link" href="{{ site.booking_link }}" target="_blank" rel="noopener">{{ site.schedule.fallback }}</a>
+    </div>
+    <div class="scheduler">
+      <div class="calendly-inline-widget" data-url="{{ site.booking_link }}" data-resize="true"></div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="band band-compact" id="contact">
   <div class="wrap contact">
     <div>
       <h2>{{ site.contact.heading }}</h2>
@@ -124,7 +139,7 @@
         <label class="choice"><input type="radio" name="role" value="Parent" checked> Parent</label>
         <label class="choice"><input type="radio" name="role" value="Student"> Student</label>
       </fieldset>
-      <label>Where are you applying, and what do you need help with?<textarea id="f-message" name="message" rows="5" required></textarea></label>
+      <label>Where are you applying, and what do you need help with?<textarea id="f-message" name="message" rows="4" required></textarea></label>
       <input class="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form-foot">
         <button class="btn" type="submit">{{ site.contact.button }}</button>
@@ -137,6 +152,9 @@
 {% endblock %}
 
 {% block scripts %}
+{% if site.booking_link %}
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+{% endif %}
 <script>
 {
   const form = document.getElementById('inquiry');

@@ -46,12 +46,21 @@ Files that start with `_` are never published, so you can keep drafts that way, 
 | What | Where it's set | Status |
 |---|---|---|
 | Business name: **Candor Admissions** | `brand_name` and `page_title` in `content.yaml` | Done |
-| Calendly (free 20-minute intro call) | `booking_link` in `content.yaml` | Done. Every Book button opens it. |
+| Calendly (free 20-minute intro call) | `booking_link` in `content.yaml` | Done. See "How booking works" below. |
 | Inquiry form (Formspree) | `form_endpoint` in `content.yaml` | Done. Messages go to the email on your Formspree account. |
 | Prices | `services` in `content.yaml` | Confirmed |
 | Photo | `photo` in `content.yaml` | **Still to do** (see below) |
 | Domain | a `CNAME` file (see the end of this guide) | **Still to do** |
 | Business email in the footer | `email` in `content.yaml` | Optional, currently hidden |
+
+### How booking works on the homepage
+
+- **Book buttons at the top** (header and the first section) open your Calendly page in a new tab.
+- **The calendar section** ("Book your free intro call") has your Calendly scheduler built into the page, so parents can pick a time without leaving the site. Its heading and text are under `schedule` in `content.yaml`. It has a small "open it in a new tab" link in case the calendar is slow or blocked.
+- **The button in the red section** scrolls down to that calendar.
+- **The inquiry form** sits below the calendar as a smaller option for people who want to ask a question first.
+
+The calendar's colours and the questions it asks (name, email, and anything you add like "Where are you applying?") are set in your Calendly account, not here. Changing colours inside the calendar needs a paid Calendly plan.
 
 **To change your Calendly or Formspree link later,** replace the address between the quotes in `content.yaml`, or ask Claude: "Update my Calendly link to …"
 

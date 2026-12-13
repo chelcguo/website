@@ -27,9 +27,12 @@ announcement: "Now booking for Regular Decision deadlines · Every edit returned
 
 # ---------- Booking, inquiry form, email and photo ----------
 
-# Your Calendly link for the free 20-minute call. Every "Book"
-# button on the site opens it. If you ever clear it to "", the
-# buttons scroll down to the inquiry form instead.
+# Your Calendly link for the free 20-minute call. It's used three
+# ways: the Book buttons at the top open it in a new tab, the
+# calendar section shows it built into the page, and the button in
+# the red section scrolls down to that calendar. If you ever clear
+# it to "", the calendar section hides and the buttons scroll to
+# the inquiry form instead.
 booking_link: "https://calendly.com/candoradmissions/free-intro-call"
 
 # Your Formspree form address. Inquiry form messages go here and
@@ -167,7 +170,18 @@ booking:
     - "Pay by Zelle or PayPal"
 
 
+# ---------- Booking calendar ----------
+# The section with your Calendly calendar built into the page.
+# It uses the booking_link above and only shows when that's set.
+
+schedule:
+  heading: "Book your free intro call"
+  text: "20 minutes over Zoom. We look at where your application stands and what to prioritize with the time left."
+  fallback: "Calendar not loading? Open it in a new tab"
+
+
 # ---------- Inquiry form ----------
+# A smaller option below the calendar, for people with questions.
 
 contact:
   heading: "Prefer to ask a question first?"
