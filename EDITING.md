@@ -49,7 +49,7 @@ Files that start with `_` are never published, so you can keep drafts that way, 
 | Calendly (free 20-minute intro call) | `booking_link` in `content.yaml` | Done. See "How booking works" below. |
 | Inquiry form (Formspree) | `form_endpoint` in `content.yaml` | Done. Messages go to the email on your Formspree account. |
 | Prices and packages | `services` in `content.yaml` | Confirmed. Each service can have an optional `label` (small red text, e.g. "Recommended") and an `includes` list of bullet points. |
-| Photo | `photo` in `content.yaml` | **Still to do** (see below) |
+| Photo | `photo` in `content.yaml` (file: `images/chelsea.jpg`) | Done. `photo_position` controls which part stays in view on smaller screens. |
 | Domain | a `CNAME` file (see the end of this guide) | **Still to do** |
 | Business email in the footer | `email` in `content.yaml` | Optional, currently hidden |
 
@@ -64,7 +64,7 @@ The calendar's colours and the questions it asks (name, email, and anything you 
 
 **To change your Calendly or Formspree link later,** replace the address between the quotes in `content.yaml`, or ask Claude: "Update my Calendly link to …"
 
-**To add your photo,** upload it to the `images` folder and set `photo`, e.g. `photo: "images/chelsea.jpg"`, or send it to Claude and ask it to add it. A portrait-shaped photo works best.
+**To replace your photo,** upload a new one to the `images` folder and set `photo`, e.g. `photo: "images/chelsea.jpg"`, or send it to Claude and ask it to add it. A portrait-shaped photo works best.
 
 **Testing the inquiry form:** send yourself a test message from the live site. If it doesn't arrive, check your Formspree dashboard and your spam folder.
 

@@ -14,7 +14,7 @@
     <figure class="portrait-figure">
       <div class="portrait">
         {% if site.photo %}
-        <img src="{{ site.photo }}" alt="{{ site.photo_alt }}">
+        <img src="{{ site.photo }}" alt="{{ site.photo_alt }}"{% if site.photo_position %} style="object-position: {{ site.photo_position }}"{% endif %}>
         {% else %}
         <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="200" cy="190" r="78"/><path d="M60 500c0-95 63-165 140-165s140 70 140 165z"/></svg>
         <span class="portrait-note">Photo coming soon</span>
