@@ -12,30 +12,29 @@
 
 name: "Chelsea Guo"
 
-# What shows in the top-left corner. When you pick a business
-# name, put it here (for example "Red Pen Admissions").
-brand_name: "Chelsea Guo"
+# Your business name. Shows in the top-left corner, the footer
+# and browser tabs.
+brand_name: "Candor Admissions"
 brand_tagline: "College essay & admissions consulting"
 
 # Shown in Google results and when someone shares your link.
-page_title: "Chelsea Guo | College Essay & Admissions Consulting"
+page_title: "Candor Admissions | College Essay & Admissions Consulting"
 page_description: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford freshman admitted to four Ivy League colleges. Every edit returned within 24 hours."
 
 # The thin red strip at the very top. Leave "" to hide it.
 announcement: "Now booking for Regular Decision deadlines · Every edit returned within 24 hours"
 
 
-# ---------- Links you still need to add ----------
+# ---------- Booking, inquiry form, email and photo ----------
 
-# Your Calendly link for the free 20-minute call, e.g.
-# "https://calendly.com/your-name/free-consult"
-# While it's empty, every "Book" button scrolls to the inquiry form.
-booking_link: ""
+# Your Calendly link for the free 20-minute call. Every "Book"
+# button on the site opens it. If you ever clear it to "", the
+# buttons scroll down to the inquiry form instead.
+booking_link: "https://calendly.com/candoradmissions/free-intro-call"
 
-# Your Formspree form address, e.g. "https://formspree.io/f/abcd1234"
-# (see EDITING.md). While it's empty, the form shows a
-# "not connected yet" message instead of sending.
-form_endpoint: ""
+# Your Formspree form address. Inquiry form messages go here and
+# Formspree emails them to you.
+form_endpoint: "https://formspree.io/f/xbgyornw"
 
 # Your business email. Leave "" to hide it.
 email: ""

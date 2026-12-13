@@ -1,4 +1,4 @@
-# Chelsea Guo · College essay & admissions consulting
+# Candor Admissions · College essay & admissions consulting
 
 The source for the website. **To change anything, read [EDITING.md](EDITING.md).**
 

@@ -41,14 +41,23 @@ If the site stops updating after an edit, a quote or space probably went missing
 
 Files that start with `_` are never published, so you can keep drafts that way, e.g. `_draft-interview-tips.md`.
 
-## Things to finish before you share the site
+## Your accounts and links
 
-- [ ] **Calendly:** make a free account, create a 20-minute "Free intro call" event, and put the link in `booking_link`. Until then, every Book button scrolls down to the inquiry form.
-- [ ] **Inquiry form:** make a free account at formspree.io, create a form, and put its address (`https://formspree.io/f/...`) in `form_endpoint`. Messages then arrive in your email. Until then, the form says it isn't connected.
-- [ ] **Photo:** add a photo to `images/` and set `photo`, e.g. `photo: "images/chelsea.jpg"`. A portrait-shaped photo works best.
-- [ ] **Business name:** when you decide, change `brand_name` (and `page_title`).
-- [ ] **Email:** add a business email in `email` if you want it in the footer.
-- [ ] **Prices:** the current prices are a first draft based on what similar services charge. Adjust them in `content.yaml`.
+| What | Where it's set | Status |
+|---|---|---|
+| Business name: **Candor Admissions** | `brand_name` and `page_title` in `content.yaml` | Done |
+| Calendly (free 20-minute intro call) | `booking_link` in `content.yaml` | Done. Every Book button opens it. |
+| Inquiry form (Formspree) | `form_endpoint` in `content.yaml` | Done. Messages go to the email on your Formspree account. |
+| Prices | `services` in `content.yaml` | Confirmed |
+| Photo | `photo` in `content.yaml` | **Still to do** (see below) |
+| Domain | a `CNAME` file (see the end of this guide) | **Still to do** |
+| Business email in the footer | `email` in `content.yaml` | Optional, currently hidden |
+
+**To change your Calendly or Formspree link later,** replace the address between the quotes in `content.yaml`, or ask Claude: "Update my Calendly link to …"
+
+**To add your photo,** upload it to the `images` folder and set `photo`, e.g. `photo: "images/chelsea.jpg"`, or send it to Claude and ask it to add it. A portrait-shaped photo works best.
+
+**Testing the inquiry form:** send yourself a test message from the live site. If it doesn't arrive, check your Formspree dashboard and your spam folder.
 
 ## Previewing on your own computer (optional)
 
