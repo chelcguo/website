@@ -70,9 +70,14 @@
     <div class="services">
       {% for s in site.services %}
       <div class="service{% if loop.first %} service-free{% endif %}">
-        <h3>{{ s.name }}</h3>
+        <h3>{% if s.label %}<span class="service-label">{{ s.label }}</span>{% endif %}{{ s.name }}</h3>
         <p class="price">{{ s.price }}<small>{{ s.unit }}</small></p>
         <p class="service-desc">{{ s.description }}</p>
+        {% if s.includes %}
+        <ul class="service-includes">
+          {% for i in s.includes %}<li>{{ i }}</li>{% endfor %}
+        </ul>
+        {% endif %}
       </div>
       {% endfor %}
     </div>
