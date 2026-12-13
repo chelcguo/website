@@ -11,13 +11,16 @@
         <a class="text-link" href="#services">{{ site.hero.link }}</a>
       </div>
     </div>
-    <figure class="portrait">
-      {% if site.photo %}
-      <img src="{{ site.photo }}" alt="{{ site.photo_alt }}">
-      {% else %}
-      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="200" cy="190" r="78"/><path d="M60 500c0-95 63-165 140-165s140 70 140 165z"/></svg>
-      <figcaption>Photo coming soon</figcaption>
-      {% endif %}
+    <figure class="portrait-figure">
+      <div class="portrait">
+        {% if site.photo %}
+        <img src="{{ site.photo }}" alt="{{ site.photo_alt }}">
+        {% else %}
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="200" cy="190" r="78"/><path d="M60 500c0-95 63-165 140-165s140 70 140 165z"/></svg>
+        <span class="portrait-note">Photo coming soon</span>
+        {% endif %}
+      </div>
+      {% if site.photo_caption %}<figcaption class="portrait-name">{{ site.photo_caption }}</figcaption>{% endif %}
     </figure>
   </div>
 </section>

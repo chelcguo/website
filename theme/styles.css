@@ -62,10 +62,12 @@ nav a:not(.btn):hover { color: var(--cardinal); }
 .hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 .hero .lede { font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 33em; margin: 24px 0 34px; }
 .actions { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }
-.portrait { margin: 0; aspect-ratio: 4 / 5; background: var(--placeholder); border-radius: 4px; overflow: hidden; position: relative; }
+.portrait-figure { margin: 0; }
+.portrait { aspect-ratio: 4 / 5; background: var(--placeholder); border-radius: 4px; overflow: hidden; position: relative; }
 .portrait img { width: 100%; height: 100%; object-fit: cover; }
 .portrait svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--placeholder-shape); }
-.portrait figcaption { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 13px; color: var(--muted); }
+.portrait-name { margin-top: 14px; font: 600 19px/1.3 var(--serif); letter-spacing: -0.01em; }
+.portrait-note { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 13px; color: var(--muted); }
 
 /* Highlights strip */
 .strip { background: var(--stone); }
@@ -182,7 +184,8 @@ legend { float: left; margin-right: 8px; font-size: 15px; font-weight: 500; }
 /* Tablet */
 @media (max-width: 900px) {
   .hero, .about, .approach, .booking-inner, .schedule, .contact { grid-template-columns: minmax(0, 1fr); }
-  .portrait { max-width: 440px; aspect-ratio: 5 / 4; }
+  .portrait-figure { max-width: 440px; }
+  .portrait { aspect-ratio: 5 / 4; }
   .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-text { order: -1; }
 }
@@ -193,7 +196,8 @@ legend { float: left; margin-right: 8px; font-size: 15px; font-weight: 500; }
   .nav-extra { display: none; }
   .brand { font-size: 21px; }
   .hero .lede { font-size: 17px; }
-  .portrait { aspect-ratio: 1 / 1; max-width: none; }
+  .portrait-figure { max-width: none; }
+  .portrait { aspect-ratio: 1 / 1; }
   .highlights b { font-size: 19px; }
   .manuscript { font-size: 17px; }
   .field-row { grid-template-columns: minmax(0, 1fr); }

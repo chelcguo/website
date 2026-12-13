@@ -19,7 +19,7 @@ brand_tagline: "College essay & admissions consulting"
 
 # Shown in Google results and when someone shares your link.
 page_title: "Candor Admissions | College Essay & Admissions Consulting"
-page_description: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford freshman admitted to four Ivy League colleges. Every edit returned within 24 hours."
+page_description: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford student admitted to seven UC campuses, including Berkeley, and other top-tier institutions. Every edit returned within 24 hours."
 
 # The thin red strip at the very top. Leave "" to hide it.
 announcement: "Now booking for Regular Decision deadlines · Every edit returned within 24 hours"
@@ -46,13 +46,15 @@ email: ""
 # name here, e.g. "images/chelsea.jpg". Leave "" for the placeholder.
 photo: ""
 photo_alt: "Chelsea Guo"
+# The name shown under the photo. Leave "" to hide it.
+photo_caption: "Chelsea Guo"
 
 
 # ---------- Top of the page ----------
 
 hero:
-  headline: "The story is already in your draft. I help you find it."
-  intro: "Essay editing, activities lists and interview prep for the final push before Regular Decision, from a Stanford freshman admitted to four Ivy League colleges."
+  headline: "Your college essays, edited by a humanities student and literary magazine editor."
+  intro: "Personal statements, supplementals, activities lists and interview prep for the final push before Regular Decision, from a Stanford student admitted to seven UC campuses, including Berkeley, and other top-tier institutions."
   button: "Book a free 20-minute call"
   link: "See services and prices"
 
